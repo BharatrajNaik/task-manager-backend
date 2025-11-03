@@ -1,0 +1,11 @@
+### 1. Test Create Task (POST)
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+    "title": "Verify Code Logic",
+    "completed": true
+}
+
+### 2. Test Retrieve All Tasks (GET)
+GET http://localhost:8080/api/tasks
